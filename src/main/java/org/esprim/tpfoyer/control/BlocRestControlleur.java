@@ -50,4 +50,5 @@ public class BlocRestControlleur {
         Bloc bloc = blocService.modifyBloc(b);
         return bloc;
     }
+
 }
