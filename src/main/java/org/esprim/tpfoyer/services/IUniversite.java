@@ -14,4 +14,6 @@ public interface IUniversite {
     void removeUniversite(Long idUniversite);
 
     Universite modifyUniversite(Universite u);
+    Universite affecterFoyerAUniversite(Long idFoyer, String nomUniversite);
+    Universite desaffecterFoyerAUniversite(Long idUniversite);
 }
