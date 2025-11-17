@@ -6,6 +6,7 @@ import org.esprim.tpfoyer.entity.Chambre;
 import org.esprim.tpfoyer.services.IBlocService;
 
 import org.springframework.stereotype.Controller;
+
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -49,4 +50,4 @@ public class BlocRestControlleur {
         Bloc bloc = blocService.modifyBloc(b);
         return bloc;
     }
-}
+}363336
